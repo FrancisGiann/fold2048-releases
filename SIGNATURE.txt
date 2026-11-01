@@ -1,0 +1,12 @@
+Fold 2048 0.2.0 optimized test candidate
+APK signature verification: PASSED (v2)
+Package: dev.paper.vault
+Version code: 3
+Debuggable: false
+Certificate subject: C=US, O=Android, CN=Android Debug
+Certificate SHA-256: b33178ae6305c6776f3971fda246c7f4738200830e5ad1d1709983b3c855ab63
+Public key SHA-256: 02f088afb4cb53145bbd7dafdb5bd369bfa5fe9d07c6264d9e9779b1fc375b33
+APK SHA-256: 972fe600aa21ce5b033d0e2106fbd3e354dce169c4bdff5c46e76bcc29e594e9
+APK size: 1885649 bytes
+No private signing key or credentials are included.
+This is build/signature evidence, not Android runtime or security certification.
